@@ -13,6 +13,7 @@ public class user {
 
         System.out.println("Addition of A and B is :" + res);
 
+        scan.close();
     }
 
 }

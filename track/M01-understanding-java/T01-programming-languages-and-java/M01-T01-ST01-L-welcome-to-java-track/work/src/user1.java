@@ -33,6 +33,7 @@ public class user1 {
         boolean g = scan.nextBoolean();
         System.out.println("Boolean value is :" + g);
 
+        scan.close();
     }
 
 }
