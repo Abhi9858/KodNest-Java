@@ -3,6 +3,7 @@ public class Student {
     String name;
 
     void run() {
-        System.out.println("Running ...");
+        System.out.println("Running...");
+
     }
 }
